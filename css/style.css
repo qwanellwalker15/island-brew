@@ -1,0 +1,55 @@
+/* style.css - Island Brew Cafe custom styles (on top of Bootstrap) */
+:root {
+  --ib-brown: #3b2417;
+  --ib-cream: #fbf5ec;
+  --ib-gold:  #e0a42b;
+  --ib-green: #2f7d5b;
+  --ib-bg: #fbf5ec;
+  --ib-text: #2b1d14;
+  --ib-card: #ffffff;
+}
+[data-theme="dark"] {            /* dark mode variables, toggled by js/main.js */
+  --ib-bg: #1c1410;
+  --ib-text: #f3e9dc;
+  --ib-card: #2b1f18;
+}
+body { background: var(--ib-bg); color: var(--ib-text); font-family: "Segoe UI", system-ui, sans-serif; transition: background .3s, color .3s; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+a { color: var(--ib-green); }
+[data-theme="dark"] a { color: #7fd1a8; }
+
+.skip-link { position: absolute; left: -999px; background: var(--ib-gold); color: #000; padding: .5rem 1rem; z-index: 2000; }
+.skip-link:focus { left: 0; top: 0; }
+
+.ib-nav { background: var(--ib-brown); }
+.ib-nav .nav-link { transition: color .2s, transform .2s; }
+.ib-nav .nav-link:hover, .ib-nav .nav-link.active { color: var(--ib-gold); transform: translateY(-1px); }
+
+.btn-ib { background: var(--ib-gold); color: #2b1d14; border: none; font-weight: 600; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn-ib:hover { background: #f1b83e; color: #000; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+
+.hero {
+  min-height: 70vh;
+  background: linear-gradient(rgba(40,22,12,.65), rgba(40,22,12,.75)),
+              repeating-linear-gradient(45deg, #5a3a26 0 20px, #4a2f1f 20px 40px);
+}
+.ib-card { background: var(--ib-card); color: var(--ib-text); border: none; border-radius: 14px; }
+.hover-lift { transition: transform .25s, box-shadow .25s; }
+.hover-lift:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,.2); }
+.form-control, .form-select { background: var(--ib-card); color: var(--ib-text); }
+.is-invalid-msg { color: #dc3545; font-size: .85rem; }
+
+.ib-footer { background: var(--ib-brown); color: #eadfce; }
+.ib-footer a { color: var(--ib-gold); }
+
+/* fade-in animation used on the hero */
+.fade-in { animation: fadeIn 1s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+.menu-item.hide { display: none; }
+
+/* Responsive tweaks (Bootstrap grid handles most of it) */
+@media (max-width: 576px) {
+  .hero h1 { font-size: 2.4rem; }
+  .hero .btn { display: block; margin: .5rem auto !important; max-width: 260px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

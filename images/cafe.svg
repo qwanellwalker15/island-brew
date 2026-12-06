@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cafe storefront">
+<rect width="400" height="300" fill="#bfe3f0"/><rect y="230" width="400" height="70" fill="#d9c7a3"/>
+<rect x="70" y="90" width="260" height="140" fill="#3b2417"/><path d="M60 90h280l-20-40H80z" fill="#2f7d5b"/>
+<rect x="95" y="120" width="90" height="70" fill="#f3e3cc"/><rect x="215" y="120" width="40" height="110" fill="#e0a42b"/>
+<rect x="270" y="120" width="40" height="70" fill="#f3e3cc"/><circle cx="350" cy="50" r="25" fill="#f6c453"/></svg>
